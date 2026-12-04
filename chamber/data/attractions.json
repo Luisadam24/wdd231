@@ -1,0 +1,58 @@
+[
+    {
+        "name": "Chapungu Sculpture Park",
+        "image": "chapungu.webp",
+        "address": "Msasa, Harare, Zimbabwe",
+        "description": "Chapungu Sculpture Park displays beautiful stone sculptures created by Zimbabwean artists. Visitors can explore the artwork and enjoy the peaceful surroundings.",
+        "details": "The park celebrates Zimbabwean stone sculpture and provides an opportunity to learn about local art and culture."
+    },
+    {
+        "name": "Mukuvisi Woodlands",
+        "image": "mukuvisi.webp",
+        "address": "Hillside, Harare, Zimbabwe",
+        "description": "Mukuvisi Woodlands is a nature reserve where visitors can enjoy walking trails, wildlife and natural scenery.",
+        "details": "Visitors can enjoy guided tours, bird watching, horse riding and opportunities to see wildlife."
+    },
+    {
+        "name": "Mazowe Dam Resort",
+        "image": "mazowe-dam.webp",
+        "address": "Mazowe, Mashonaland Central, Zimbabwe",
+        "description": "Mazowe Dam is a popular destination for outdoor activities, relaxing views and spending time near the water.",
+        "details": "Visitors can enjoy fishing, boating and beautiful views of the surrounding landscape."
+    },
+    {
+        "name": "Hwange National Park",
+        "image": "hwange.webp",
+        "address": "Hwange, Matabeleland North, Zimbabwe",
+        "description": "Hwange National Park is one of Zimbabwe's best-known wildlife destinations, offering opportunities to see elephants and other animals.",
+        "details": "The park is famous for its large elephant population and exciting wildlife viewing experiences."
+    },
+    {
+        "name": "Harare Gardens",
+        "image": "harare-gardens.webp",
+        "address": "Central Harare, Harare, Zimbabwe",
+        "description": "Harare Gardens is a public park in the city centre where visitors can relax and enjoy green spaces.",
+        "details": "The gardens offer a peaceful break from the busy city and are suitable for walks, picnics and relaxation."
+    },
+    {
+        "name": "Great Zimbabwe Ruins",
+        "image": "great-zimbabwe.webp",
+        "address": "Masvingo, Masvingo Province, Zimbabwe",
+        "description": "Great Zimbabwe is an important historical site known for its impressive ancient stone structures.",
+        "details": "The ruins provide insight into the history, architecture and achievements of an ancient African civilisation."
+    },
+    {
+        "name": "Lake Chivero",
+        "image": "chivero.webp",
+        "address": "Lake Chivero Recreational Park, Zimbabwe",
+        "description": "Lake Chivero is a scenic destination known for its water views, wildlife and outdoor recreational activities.",
+        "details": "Visitors can enjoy fishing, boating, bird watching and wildlife viewing around the lake."
+    },
+    {
+        "name": "Chinhoyi Caves",
+        "image": "chinhoyi-caves.webp",
+        "address": "Chinhoyi, Mashonaland West, Zimbabwe",
+        "description": "Chinhoyi Caves are famous for their limestone caves and the beautiful deep-blue water of the Sleeping Pool.",
+        "details": "The caves are a popular attraction for visitors interested in nature, geology and exploring Zimbabwe's natural landmarks."
+    }
+]

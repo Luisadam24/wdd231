@@ -1,7 +1,7 @@
 // Footer dates
 document.querySelector("#current-year").textContent = new Date().getFullYear();
 document.querySelector("#last-modified").textContent = document.lastModified;
-import { attractions } from "../data/attractions.mjs";
+import { attractions } from "../data/attractions.json" with {type: "json"};
 
 // Discover elements
 const discoverContainer = document.querySelector("#discover-container");
