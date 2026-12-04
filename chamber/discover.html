@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Luis Adam">
+    <meta name="description" content="Discover interesting places, attractions and destinations in Harare and across Zimbabwe with the Harare Chamber of Commerce.">
+    <meta property="og:title" content="Discover | Harare Chamber of Commerce">
+    <meta property="og:description" content="Explore interesting places and attractions in Harare and across Zimbabwe.">
+    <meta property="og:image" content="https://luisadam24.github.io/wdd231/chamber/images/harare-gardens.webp">
+    <meta property="og:url" content="https://luisadam24.github.io/wdd231/chamber/discover.html">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Discover | Harare Chamber of Commerce</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <link rel="stylesheet" href="styles/discover.css">
+    <script type="module" src="scripts/discover.js"></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a href="index.html" class="brand">
+            <img src="images/buildings-fill.svg" alt="logo">
+            <span>Harare Chamber of Commerce</span>
+        </a>
+
+        <button class="hamburger" id="menu-button" aria-label="Toggle navigation" aria-expanded="false"></button>
+
+        <button id="theme-button" class="theme-button" aria-label="Switch color theme" aria-pressed="false">
+            ◐
+        </button>
+
+    </header>
+
+    <nav class="navigation" id="navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="directory.html">Directory</a></li>
+            <li><a href="join.html">Join</a></li>
+            <li class="current"><a href="discover.html" aria-current="page">Discover</a></li>
+        </ul>
+    </nav>
+
+    <main class="discover-main">
+
+        <h1>Discover Zimbabwe</h1>
+
+        <p class="intro">
+            Explore interesting destinations, natural attractions, cultural landmarks and places worth visiting in Harare and across Zimbabwe.</p>
+
+        <div id="visit-message" class="visit-message" aria-live="polite">
+        </div>
+
+        <section class="discover-grid" id="discover-container" aria-label="Places of interest">
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="site-contact">
+                <h2>Harare Chamber of Commerce</h2>
+                <p>Harare, Zimbabwe</p>
+                <p>Email: hchamber24gmail.com</p>
+                <p>Phone: +263 787 272 320</p>
+            </div>
+
+            <div class="social-links">
+
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <img src="images/instagram.svg" alt="" width="24" height="24"></a>
+
+                <a href="https://www.twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+                    <img src="images/twitter-x.svg" alt="" width="24" height="24"></a>
+
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <img src="images/linkedin.svg" alt="" width="24" height="24"></a>
+
+            </div>
+
+            <div class="footer-project">
+                <p>WDD231 Class Project</p>
+                <p>Developed by Luis Adam</p>
+                <p>&copy; <span id="current-year"></span> Harare Chamber of Commerce</p>
+                <p>Last Modification:<span id="last-modified"></span></p>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

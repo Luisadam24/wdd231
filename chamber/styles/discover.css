@@ -1,0 +1,151 @@
+.discover-main h1 {margin-bottom: 12px;}
+.visit-message {
+    margin: 20px 0;
+    padding: 14px 18px;
+    border-left: 5px solid var(--teal);
+    border-radius: 5px;
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 600;
+}
+/* Small screen layout: 320px - 640px */
+.discover-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "a"
+        "b"
+        "c"
+        "d"
+        "e"
+        "f"
+        "g"
+        "h";
+    gap: 18px;
+}
+.discover-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+}
+.discover-card:nth-child(1) {grid-area: a;}
+.discover-card:nth-child(2) {grid-area: b;}
+.discover-card:nth-child(3) {grid-area: c;}
+.discover-card:nth-child(4) {grid-area: d;}
+.discover-card:nth-child(5) {grid-area: e;}
+.discover-card:nth-child(6) {grid-area: f;}
+.discover-card:nth-child(7) {grid-area: g;}
+.discover-card:nth-child(8) {grid-area: h;}
+.discover-card h2 {
+    margin: 0;
+    padding: 12px;
+    background: var(--surface-soft);
+    color: var(--navy);
+    font-size: 18px;
+    text-align: center;
+}
+.discover-card figure {
+    margin: 0;
+    padding: 12px 12px 0;
+}
+.discover-card figure img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    border-radius: 5px;
+    background: var(--surface-soft);
+    object-fit: cover;
+}
+.discover-card address {
+    padding: 10px 14px 0;
+    color: var(--teal);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+}
+.attraction-description {
+    margin: 8px 14px 12px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+.extra-details {
+    margin: 0 14px 12px;
+    padding: 10px;
+    border-left: 3px solid var(--teal);
+    background: var(--surface-soft);
+    color: var(--text);
+    font-size: 14px;
+}
+.extra-details p {margin: 0;}
+.learn-more {
+    min-height: 44px;
+    margin: 0 14px 14px;
+    padding: 9px 18px;
+    border: none;
+    border-radius: 5px;
+    background: var(--teal);
+    color: var(--white);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+.learn-more:hover {background: var(--teal-hover);}
+/* Medium screen layout: 641px - 1024px */
+@media (min-width: 641px) {
+    .discover-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "a a"
+            "b c"
+            "d d"
+            "e f"
+            "g h";
+        gap: 20px;
+    }
+
+    .discover-card figure img {
+        height: 200px;
+    }
+}
+/* Large screen layout: 1025px and above */
+@media (min-width: 1025px) {
+    .discover-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-areas:
+            "a a b c"
+            "d e b f"
+            "g g h h";
+        gap: 22px;
+    }
+
+    .discover-card figure img {transition: transform 250ms ease, filter 250ms ease;}
+
+    .discover-card figure {overflow: hidden;}
+}
+/* Hover effects only on devices with a mouse */
+@media (min-width: 1025px) and (hover: hover) {
+    .discover-card figure img:hover {
+        transform: scale(1.05);
+        filter: brightness(1.08);
+    }
+}
+/* Dark mode discover page */
+body.dark-mode .discover-card h2 {color: var(--white);}
+body.dark-mode .discover-card address {color: var(--teal-light);}
+body.dark-mode .visit-message {
+    background: var(--surface);
+    color: var(--text);
+}
+/* Accessibility */
+.learn-more:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+    .discover-card figure img {
+        transition: none;
+    }
+}
