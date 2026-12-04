@@ -1,7 +1,7 @@
+import attractions from "../data/attractions.json" with { type: "json" };
 // Footer dates
 document.querySelector("#current-year").textContent = new Date().getFullYear();
 document.querySelector("#last-modified").textContent = document.lastModified;
-import { attractions } from "../data/attractions.json" with {type: "json"};
 
 // Discover elements
 const discoverContainer = document.querySelector("#discover-container");
@@ -18,11 +18,11 @@ function displayAttractions() {
             <h2>${attraction.name}</h2>
             <figure>
                 <img
-                    src="images/${attraction.image}"
+                    src="./images/${attraction.image}"
                     alt="${attraction.name}"
                     width="300"
                     height="200"
-                    loading="${index < 2 ? "eager" : "lazy"}"
+                    loading="lazy"
                 >
             </figure>
             <address>${attraction.address}</address>
