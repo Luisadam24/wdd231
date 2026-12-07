@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Luis Adam">
+    <meta name="description" content="Jersey Hub is your destination for exploring a collection of football jerseys.">
+    <meta property="og:title" content="Home | Jersey Hub">
+    <meta property="og:description" content="Explore football jerseys at Jersey Hub from popular football clubs.">
+    <meta property="og:image" content="https://luisadam24.github.io/wdd231/final/images/home-hero.webp">
+    <meta property="og:url" content="https://luisadam24.github.io/wdd231/final/index.html">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <title>Home | Jersey Hub</title>
+
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/home.js" defer></script>
+</head>
+
+<body class="home-page">
+
+    <header class="site-header">
+
+        <a href="index.html" class="brand">
+            <img src="images/shop.svg" alt="">
+            <span>Jersey Hub</span>
+        </a>
+
+        <button class="hamburger" id="menu-button" aria-label="Toggle navigation" aria-expanded="false"></button>
+
+        <button id="theme-button" class="theme-button" aria-label="Switch color theme" aria-pressed="false">
+            ◐
+        </button>
+
+    </header>
+
+    <nav class="navigation" id="navigation">
+        <ul>
+            <li class="current"><a href="index.html" aria-current="page">Home</a></li>
+            <li>
+                <a href="catalog.html">Catalog</a>
+            </li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <h1>Jersey Hub</h1>
+
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-heading">
+
+            <img src="images/home-hero.webp" alt="A football store displaying jerseys" width="1442" height="900"
+                loading="eager">
+
+            <div class="hero-content">
+                <h2 id="hero-heading">Support your team. Show love for your team.</h2>
+                <p>Explore football kits from popular clubs.
+                    Find your favourite team's colours and represent them with pride.</p>
+                <a href="catalog.html" class="join-button">
+                    View our Catalog</a>
+            </div>
+
+        </section>
+
+        <!-- About Jersey Hub -->
+        <section class="about-section" aria-labelledby="about-heading">
+
+            <h2 id="about-heading">About Jersey Hub</h2>
+            <p>Jersey Hub is your one-stop shop for all things football jerseys. We offer a wide range of authentic team
+                kits from the most popular clubs around the world.
+                Explore the catalog and find a jersey for the team you support.</p>
+            <a href="about.html">Explore More About Us</a>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="site-contact">
+                <h2>Jersey Hub</h2>
+                <p>Harare, Zimbabwe</p>
+                <p>Email: jhub24gmail.com</p>
+                <p>Phone: +263 787 272 320</p>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <img src="images/instagram.svg" alt="" width="24" height="24">
+                </a>
+
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+                    <img src="images/facebook.svg" alt="" width="24" height="24">
+                </a>
+
+                <a href="https://www.whatsapp.com/+263787272320" target="_blank" rel="noopener noreferrer"
+                    aria-label="WhatsApp">
+                    <img src="images/whatsapp.svg" alt="" width="24" height="24">
+                </a>
+            </div>
+
+            <div class="footer-project">
+                <p>WDD231 Final Project</p>
+                <p>Developed by Luis Adam</p>
+                <p>&copy; <span id="current-year"></span> Jersey Hub</p>
+                <p>Last Modification: <span id="last-modified"></span></p>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
