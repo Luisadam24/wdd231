@@ -17,7 +17,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
-
     <title>Home | Jersey Hub</title>
 
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
@@ -25,7 +24,7 @@
     <link rel="stylesheet" href="styles/base.css">
     <link rel="stylesheet" href="styles/larger.css">
 
-    <script src="scripts/home.js" defer></script>
+    <script src="scripts/main.js" defer></script>
 </head>
 
 <body class="home-page">
@@ -36,9 +35,7 @@
             <img src="images/shop.svg" alt="">
             <span>Jersey Hub</span>
         </a>
-
         <button class="hamburger" id="menu-button" aria-label="Toggle navigation" aria-expanded="false"></button>
-
         <button id="theme-button" class="theme-button" aria-label="Switch color theme" aria-pressed="false">
             ◐
         </button>
@@ -48,9 +45,7 @@
     <nav class="navigation" id="navigation">
         <ul>
             <li class="current"><a href="index.html" aria-current="page">Home</a></li>
-            <li>
-                <a href="catalog.html">Catalog</a>
-            </li>
+            <li><a href="catalog.html">Catalog</a></li>
             <li><a href="about.html">About Us</a></li>
         </ul>
     </nav>
@@ -58,33 +53,43 @@
     <main>
 
         <h1>Jersey Hub</h1>
-
         <!-- Hero Section -->
-        <section class="hero" aria-labelledby="hero-heading">
+        <section class="hero">
 
-            <img src="images/home-hero.webp" alt="A football store displaying jerseys" width="1442" height="900"
-                loading="eager">
-
+            <img src="images/home-hero.webp" alt="A football store displaying jerseys" width="1442" height="900" loading="eager">
             <div class="hero-content">
                 <h2 id="hero-heading">Support your team. Show love for your team.</h2>
-                <p>Explore football kits from popular clubs.
-                    Find your favourite team's colours and represent them with pride.</p>
-                <a href="catalog.html" class="join-button">
-                    View our Catalog</a>
+                <p>Explore football kits from popular clubs. Find your favourite team's colours and represent them with pride.</p>
+                <a href="catalog.html" class="join-button"> View our Catalog</a>
             </div>
 
         </section>
 
         <!-- About Jersey Hub -->
-        <section class="about-section" aria-labelledby="about-heading">
+        <section class="about-section">
 
-            <h2 id="about-heading">About Jersey Hub</h2>
+            <h2>About Jersey Hub</h2>
             <p>Jersey Hub is your one-stop shop for all things football jerseys. We offer a wide range of authentic team
                 kits from the most popular clubs around the world.
                 Explore the catalog and find a jersey for the team you support.</p>
             <a href="about.html">Explore More About Us</a>
 
         </section>
+        <!-- Welcome Modal -->
+        <dialog id="welcome-dialog">
+        
+            <div class="modal-content">
+        
+                <h2>Welcome to Jersey Hub!</h2>
+                <p>Explore football jerseys from popular clubs
+                   and national teams. Find the colours that
+                   represent your team!
+                </p>
+                <button id="close-dialog" type="button"> Continue Exploring</button>
+            </div>
+        
+        </dialog>
+
 
     </main>
 
@@ -103,11 +108,9 @@
                 <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                     <img src="images/instagram.svg" alt="" width="24" height="24">
                 </a>
-
                 <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                     <img src="images/facebook.svg" alt="" width="24" height="24">
                 </a>
-
                 <a href="https://wa.me/+263787272320" target="_blank" rel="noopener noreferrer"
                     aria-label="WhatsApp">
                     <img src="images/whatsapp.svg" alt="" width="24" height="24">
