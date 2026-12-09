@@ -439,15 +439,6 @@ body.dark-mode .about-section h2 {
 .contact-form button:hover {
     opacity: 0.85;
 }
-.join-button {
-    display: inline-block;
-    padding: 12px 20px;
-    background-color: var(--teal);
-    color: #ffffff;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: 700;
-}
 
 .join-button:link,
 .join-button:visited {
