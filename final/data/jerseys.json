@@ -1,0 +1,182 @@
+[
+    {
+        "id": 1,
+        "club": "FC Barcelona",
+        "country": "Spain",
+        "league": "La Liga",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/barcelona.webp"
+    },
+    {
+        "id": 2,
+        "club": "Atletico Madrid",
+        "country": "Spain",
+        "league": "La Liga",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/atletico.webp"
+    },
+    {
+        "id": 3,
+        "club": "Real Madrid",
+        "country": "Spain",
+        "league": "La Liga",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/madrid.webp"
+    },
+    {
+        "id": 4,
+        "club": "Manchester City",
+        "country": "England",
+        "league": "Premier League",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/city.webp"
+    },
+    {
+        "id": 5,
+        "club": "Manchester United",
+        "country": "England",
+        "league": "Premier League",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/manchester.webp"
+    },
+    {
+        "id": 6,
+        "club": "Chelsea",
+        "country": "England",
+        "league": "Premier League",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/chelsea.webp"
+    },
+    {
+        "id": 7,
+        "club": "Arsenal",
+        "country": "England",
+        "league": "Premier League",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/arsenal.webp"
+    },
+    {
+        "id": 8,
+        "club": "AS Roma",
+        "country": "Italy",
+        "league": "Serie A",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/roma.webp"
+    },
+    {
+        "id": 9,
+        "club": "Paris Saint-Germain",
+        "country": "France",
+        "league": "Ligue 1",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/psg.webp"
+    },
+    {
+        "id": 10,
+        "club": "Hull City",
+        "country": "England",
+        "league": "Championship",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/hull.webp"
+    },
+    {
+        "id": 11,
+        "club": "Argentina",
+        "country": "Argentina",
+        "league": "National Team",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/argentina.webp"
+    },
+    {
+        "id": 12,
+        "club": "Morocco",
+        "country": "Morocco",
+        "league": "National Team",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/morocco.webp"
+    },
+    {
+        "id": 13,
+        "club": "Senegal",
+        "country": "Senegal",
+        "league": "National Team",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/senegal.webp"
+    },
+    {
+        "id": 14,
+        "club": "Juventus",
+        "country": "Italy",
+        "league": "Serie A",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/juventus.webp"
+    },
+    {
+        "id": 15,
+        "club": "Newcastle United",
+        "country": "England",
+        "league": "Premier League",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/newcastle.webp"
+    },
+    {
+        "id": 16,
+        "club": "Liverpool",
+        "country": "England",
+        "league": "Premier League",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/liverpool.webp"
+    },
+    {
+        "id": 17,
+        "club": "AC Milan",
+        "country": "Italy",
+        "league": "Serie A",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/milan.webp"
+    },
+    {
+        "id": 18,
+        "club": "Inter Milan",
+        "country": "Italy",
+        "league": "Serie A",
+        "jersey": "Home",
+        "season": "2026/27",
+        "price": 30,
+        "image": "images/inter.webp"
+    }
+]

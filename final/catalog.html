@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Luis Adam">
+    <meta name="description" content="Jersey Hub is your destination for exploring a collection of football jerseys.">
+    <meta property="og:title" content="Catalog | Jersey Hub">
+    <meta property="og:description" content="Explore football jerseys at Jersey Hub from popular football clubs.">
+    <meta property="og:image" content="https://luisadam24.github.io/wdd231/final/images/hero-catalog.webp">
+    <meta property="og:url" content="https://luisadam24.github.io/wdd231/final/catalog.html">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <title>Catalog | Jersey Hub</title>
+
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/catalog.js" defer></script>
+</head>
+
+<body class="catalog-page">
+
+    <header class="site-header">
+
+        <a href="index.html" class="brand">
+            <img src="images/shop.svg" alt="">
+            <span>Jersey Hub</span>
+        </a>
+
+        <button class="hamburger" id="menu-button" aria-label="Toggle navigation" aria-expanded="false"></button>
+
+        <button id="theme-button" class="theme-button" aria-label="Switch color theme" aria-pressed="false">
+            ◐
+        </button>
+
+    </header>
+
+    <nav class="navigation" id="navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">
+                <a href="catalog.html" aria-current="page">Catalog</a>
+            </li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <h1>Jersey Catalog</h1>
+
+        <section class="catalog-section" aria-labelledby="catalog-heading">
+        
+            <h2 id="catalog-heading">Explore Our Jerseys</h2>
+        
+            <div class="view-buttons">
+                <button id="grid-button" class="selected" aria-pressed="true">
+                    Grid
+                </button>
+        
+                <button id="list-button" aria-pressed="false">
+                    List
+                </button>
+            </div>
+        
+            <div id="jersey-container" class="jersey-grid">
+                <p>Loading jerseys...</p>
+            </div>
+        
+        </section>
+
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="site-contact">
+                <h2>Jersey Hub</h2>
+                <p>Harare, Zimbabwe</p>
+                <p>Email: jhub24gmail.com</p>
+                <p>Phone: +263 787 272 320</p>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <img src="images/instagram.svg" alt="" width="24" height="24">
+                </a>
+
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <img src="images/facebook.svg" alt="" width="24" height="24">
+                </a>
+
+                <a href="https://wa.me/+263787272320" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                    <img src="images/whatsapp.svg" alt="" width="24" height="24">
+                </a>
+            </div>
+
+            <div class="footer-project">
+                <p>WDD231 Final Project</p>
+                <p>Developed by Luis Adam</p>
+                <p>&copy; <span id="current-year"></span> Jersey Hub</p>
+                <p>Last Modification: <span id="last-modified"></span></p>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

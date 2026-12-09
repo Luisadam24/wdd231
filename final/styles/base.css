@@ -260,3 +260,98 @@ body.dark-mode .about-section h2 {
     outline: 3px solid var(--focus);
     outline-offset: 3px;
 }
+/* Jersey catalog */
+.catalog-section {
+    display: grid;
+    gap: 18px;
+}
+
+.view-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px 0 18px;
+}
+
+.view-buttons button {
+    min-width: 85px;
+    min-height: 44px;
+    padding: 8px 16px;
+    border: 1px solid var(--navy);
+    border-radius: 5px;
+    background: var(--surface-soft);
+    color: var(--navy);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.view-buttons button:hover,
+.view-buttons button.selected {
+    background: var(--teal);
+    color: var(--white);
+}
+
+/* Jersey grid */
+.jersey-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+/* Jersey cards */
+.jersey-card {
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    background: var(--surface);
+}
+
+.jersey-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: var(--surface-soft);
+}
+
+.jersey-card h2 {
+    margin: 0;
+    padding: 12px;
+    background: var(--surface-soft);
+    color: var(--navy);
+    font-size: 18px;
+    text-align: center;
+}
+
+.jersey-card p {
+    margin: 8px 12px;
+    color: var(--text);
+    font-size: 14px;
+}
+
+/* List view */
+.jersey-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.jersey-list .jersey-card {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    align-items: center;
+}
+
+.jersey-list .jersey-card img {
+    grid-row: span 7;
+    height: 140px;
+}
+
+.jersey-list .jersey-card h2 {
+    text-align: left;
+}
+
+.jersey-list .jersey-card p {
+    margin: 4px 12px;
+}
